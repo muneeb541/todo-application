@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>My Daily Tasks</h1>
+    <p>Plan, prioritize, and track your everyday goals</p>
+  </header>
+
+  <main class="container">
+    <section class="task-form-section">
+      <form class="task-form">
+        <input type="text" placeholder="Enter a new task title..." required />
+        <input type="date" value="2027-01-02" />
+        <select>
+          <option value="High">High</option>
+          <option value="Medium">Medium</option>
+          <option value="Low">Low</option>
+        </select>
+        <button type="submit" class="btn-add">Add Task</button>
+      </form>
+    </section>
+
+    <section class="filter-section">
+      <button type="button" class="filter-btn active">All</button>
+      <button type="button" class="filter-btn">Active</button>
+      <button type="button" class="filter-btn">Completed</button>
+    </section>
+
+    <section class="task-list-section">
+      <ul class="task-list">
+        <li class="task-item completed">
+          <input type="checkbox" checked />
+          <span class="task-title">Complete DigiSkills MERN Hands-on Exercise 1</span>
+          <span class="badge priority-high">High</span>
+          <span class="due-date">2027-01-02</span>
+          <div class="actions">
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" />
+          <span class="task-title">Review HTML5 Semantic Elements & Flexbox</span>
+          <span class="badge priority-medium">Medium</span>
+          <span class="due-date">2027-01-03</span>
+          <div class="actions">
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" />
+          <span class="task-title">Push Todo App Repository to GitHub</span>
+          <span class="badge priority-high">High</span>
+          <span class="due-date">2027-01-04</span>
+          <div class="actions">
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+        <li class="task-item completed">
+          <input type="checkbox" checked />
+          <span class="task-title">Buy Groceries and Weekly Study Supplies</span>
+          <span class="badge priority-low">Low</span>
+          <span class="due-date">2027-01-05</span>
+          <div class="actions">
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" />
+          <span class="task-title">Practice Git Branching and Commit Commands</span>
+          <span class="badge priority-medium">Medium</span>
+          <span class="due-date">2027-01-06</span>
+          <div class="actions">
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2027 My Daily Tasks | Developed by Muneeb Ahmad</p>
+  </footer>
+</body>
+</html>
